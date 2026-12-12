@@ -1,23 +1,30 @@
-# VIR STUDIO AI Team Desk
+# VIR STUDIO Team Command Center
 
-A free-tier static dashboard prototype for the six-role VIR STUDIO workflow.
+A free static dashboard prototype for the VIR STUDIO content and social workflow.
 
-## Current state
-- Six role cards: Riya, Priya, Neha, Pooja, Ananya and Simran.
-- Owner instruction box saves drafts in the current browser's local storage only.
-- Clear status labels show that agents are not yet connected.
-- No Instagram publishing, DM sending, ElevenLabs calls, or AI agent execution is enabled.
+## Included in this build
+- Team roles: Riya (research), Priya (scripts), Neha (voice), Pooja (visuals), Ananya (editing), Simran (social operations), plus two planned hires (graphics designer and social account admin).
+- Task board with owner, due date and status.
+- Posting slot register that records proposed date, time, platform, format and owner approval.
+- Approval queue.
+- Manual Reel performance log: views, reach, average watch time, skip rate, saves, shares and team learning notes.
+- Account safety checklist.
+- Owner approval rule; no auto-publishing, DM sending or account setting changes.
 
-## Free deployment
-This is a static HTML page and can be hosted with GitHub Pages at no hosting cost within GitHub's applicable plan limits. Enable Pages in the repository settings and choose the `main` branch / root folder.
+## Free hosting
+This is a static HTML/CSS/JavaScript site and can be hosted on GitHub Pages within the applicable free-plan limits. The repository includes a GitHub Actions Pages workflow; enable Pages in repository Settings if it is not already enabled.
 
-## Next engineering steps
-1. Bring in the six agent prompts from the supplied ZIP and map them to roles.
-2. Add a backend/worker for AI calls; never put provider API keys in browser JavaScript.
-3. Select an AI provider that has a usable free tier and enforce usage limits.
-4. Add persistent task storage and real activity updates.
-5. Add optional voice provider integration only after checking current free-tier limits.
-6. Require VIR's explicit approval before posting or sending messages.
+## Important limitations
+- All dashboard data is stored in the current browser's localStorage. It is not shared between devices or team members and can be lost if browser data is cleared.
+- Role cards are workflow assignments, not connected autonomous AI agents.
+- Posting slots are records only. They do not schedule or publish to Instagram/Facebook.
+- Analytics are entered manually; there is no Meta Insights connection.
+- The security checklist is manual; there is no live login monitoring.
+- Never enter social passwords, recovery codes, API keys or tokens into this static dashboard.
 
-## Important
-The current dashboard is a UI prototype, not a multi-agent runtime. Local instructions are stored only in the browser that entered them and are not shared across devices or agents.
+## Next integration stages
+1. Add secure shared storage and user authentication with owner/admin/member permissions.
+2. Connect approved AI model runtime and role prompts through a server-side endpoint.
+3. Integrate Meta's authorized publishing and insights APIs only after app review/permissions and account eligibility are confirmed.
+4. Add schedule verification, publishing status callbacks and owner alerts.
+5. Add audit logs and account access monitoring; do not expose secrets in browser code.
